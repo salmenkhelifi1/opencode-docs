@@ -1,0 +1,60 @@
+{
+  "name": "opencode-docs",
+  "version": "1.1.0",
+  "description": "Local documentation MCP server for OpenCode - scrape, store, and search docs with smart content detection, recursive crawling, and Playwright support",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "opencode-docs": "./dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/salmen-madani/opencode-docs.git"
+  },
+  "homepage": "https://github.com/salmen-madani/opencode-docs#readme",
+  "bugs": {
+    "url": "https://github.com/salmen-madani/opencode-docs/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "opencode",
+    "mcp",
+    "model-context-protocol",
+    "documentation",
+    "scraper",
+    "ai",
+    "coding-assistant",
+    "claude",
+    "anthropic"
+  ],
+  "author": "Salmen Madani",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "cheerio": "^1.0.0",
+    "flexsearch": "^0.7.43",
+    "p-limit": "^6.1.0",
+    "sitemapper": "^3.2.8",
+    "turndown": "^7.2.0",
+    "zod": "^3.23.8"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.57.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/turndown": "^5.0.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
